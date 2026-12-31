@@ -1,0 +1,186 @@
+{
+  "task_id": "TASK-002",
+  "version": "v1.0-trainval",
+  "raw_scenes": 850,
+  "raw_samples": 34149,
+  "obs_len": 5,
+  "pred_len": 12,
+  "max_agents": 64,
+  "nominal_dt_sec": 0.5,
+  "dt_acceptance_bounds": [
+    0.35,
+    0.65
+  ],
+  "alignment": "Exact consecutive scene sample tokens, no interpolation, full annotation coverage",
+  "splits": {
+    "train": {
+      "path": "D:\\Projects\\my-paper\\data\\trainval_v2\\nuscenes_trainval_train_v2.npz",
+      "sha256": "b1e560f1305e596afc29137f15d3870c019b5396eb66ee43e536e4ca85b6ac26",
+      "official_scenes": 700,
+      "represented_scenes": 689,
+      "windows": 15556,
+      "agent_windows": 211599,
+      "candidate_grid_windows": 16930,
+      "excluded_dt_windows": 98,
+      "excluded_incomplete_agent_candidates": 142000,
+      "excluded_fewer_than_two_windows": 1276,
+      "dt_sec": {
+        "min": 0.394377,
+        "median": 0.499883,
+        "max": 0.64975
+      },
+      "class_agent_windows": {
+        "1": 147530,
+        "2": 58628,
+        "3": 5441
+      },
+      "truncated_windows": 0,
+      "shapes": {
+        "history": [
+          15556,
+          64,
+          5,
+          2
+        ],
+        "future": [
+          15556,
+          64,
+          12,
+          2
+        ],
+        "agent_mask": [
+          15556,
+          64
+        ],
+        "agent_type": [
+          15556,
+          64
+        ],
+        "num_agents": [
+          15556
+        ],
+        "original_num_agents": [
+          15556
+        ],
+        "sample_tokens": [
+          15556
+        ],
+        "scene_tokens": [
+          15556
+        ],
+        "instance_tokens": [
+          15556,
+          64
+        ],
+        "timestamps_us": [
+          15556,
+          17
+        ],
+        "dt_sec": [
+          15556,
+          16
+        ],
+        "sample_grid_tokens": [
+          15556,
+          17
+        ],
+        "annotation_tokens": [
+          15556,
+          64,
+          17
+        ]
+      }
+    },
+    "val": {
+      "path": "D:\\Projects\\my-paper\\data\\trainval_v2\\nuscenes_trainval_val_v2.npz",
+      "sha256": "810f705e646624817f31f883809156fcb6d3db894865d0f3bd1fdd1f07772f5a",
+      "official_scenes": 150,
+      "represented_scenes": 147,
+      "windows": 3293,
+      "agent_windows": 38879,
+      "candidate_grid_windows": 3619,
+      "excluded_dt_windows": 6,
+      "excluded_incomplete_agent_candidates": 28524,
+      "excluded_fewer_than_two_windows": 320,
+      "dt_sec": {
+        "min": 0.398234,
+        "median": 0.499884,
+        "max": 0.649904
+      },
+      "class_agent_windows": {
+        "1": 28435,
+        "2": 9170,
+        "3": 1274
+      },
+      "truncated_windows": 0,
+      "shapes": {
+        "history": [
+          3293,
+          64,
+          5,
+          2
+        ],
+        "future": [
+          3293,
+          64,
+          12,
+          2
+        ],
+        "agent_mask": [
+          3293,
+          64
+        ],
+        "agent_type": [
+          3293,
+          64
+        ],
+        "num_agents": [
+          3293
+        ],
+        "original_num_agents": [
+          3293
+        ],
+        "sample_tokens": [
+          3293
+        ],
+        "scene_tokens": [
+          3293
+        ],
+        "instance_tokens": [
+          3293,
+          64
+        ],
+        "timestamps_us": [
+          3293,
+          17
+        ],
+        "dt_sec": [
+          3293,
+          16
+        ],
+        "sample_grid_tokens": [
+          3293,
+          17
+        ],
+        "annotation_tokens": [
+          3293,
+          64,
+          17
+        ]
+      }
+    }
+  },
+  "overlap": {
+    "scene_tokens": 0,
+    "sample_tokens": 0,
+    "instance_tokens": 0,
+    "sample_grid_tokens": 0
+  },
+  "reference_sha256": {
+    "D:\\Project\\test_anaconda\\third_week\\build_multiagent_sample.py": "cffe9271243c15d331acbd464c0c200ee150e924e49b01a01bac4eeb7224a49e",
+    "D:\\Project\\test_anaconda\\third_week\\build_multiagent_dataset.py": "a9d3bcde97bd4e43711e6aa00896b2cd91d8b4a6ae185c9e5034d58f9add5a7b"
+  },
+  "builder_sha256": "4574a4c33a9eb854366132a6c79f15ea051b33bc860c99c59c7738328883f548",
+  "elapsed_seconds": 73.17378209999879,
+  "caveat": "Complete-future cohort selection persists. Actual intervals vary; primary matched analyses use nominal 0.5s."
+}

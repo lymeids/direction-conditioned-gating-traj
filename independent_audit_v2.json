@@ -1,0 +1,46 @@
+{
+  "task_id": "TASK-002",
+  "all_pass": true,
+  "splits": {
+    "train": {
+      "windows": 15556,
+      "agent_windows": 211599,
+      "grid_edges_checked": 248896,
+      "skipped_keyframe_windows": 0,
+      "skipped_keyframe_agent_windows": 0,
+      "out_of_bounds_dt_windows": 0,
+      "annotation_identity_checks": 3597183,
+      "max_coordinate_error_m": 0.0,
+      "dt_sec": {
+        "min": 0.394377,
+        "median": 0.499883,
+        "max": 0.64975
+      },
+      "unique_instances": 17202
+    },
+    "val": {
+      "windows": 3293,
+      "agent_windows": 38879,
+      "grid_edges_checked": 52688,
+      "skipped_keyframe_windows": 0,
+      "skipped_keyframe_agent_windows": 0,
+      "out_of_bounds_dt_windows": 0,
+      "annotation_identity_checks": 660943,
+      "max_coordinate_error_m": 0.0,
+      "dt_sec": {
+        "min": 0.398234,
+        "median": 0.499884,
+        "max": 0.649904
+      },
+      "unique_instances": 3377
+    }
+  },
+  "overlap": {
+    "scene_tokens": 0,
+    "sample_tokens": 0,
+    "sample_grid_tokens": 0,
+    "instance_tokens": 0
+  },
+  "elapsed_seconds": 50.97048730000097,
+  "caveat": "Future availability is still a retrospective cohort criterion; no claim of wholly prospective sampling."
+}
